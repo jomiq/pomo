@@ -1,5 +1,4 @@
 from dataclasses import dataclass
-from pymodbus import ModbusException
 from pymodbus.client import ModbusTcpClient
 
 IP = "192.168.1.113"
